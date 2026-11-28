@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-Welcome! I am a PhD student in Accounting at the University of Melbourne Business School. I work in AI and Finance, with a special focus on alternative data. You can find my [CV]() here.
+Welcome! I am a PhD student in Accounting at the [University of Melbourne Business School](https://fbe.unimelb.edu.au/). I work in AI and Finance, with a special focus on alternative data. You can find my [CV]() here.
 
 **Address**: 198 Berkeley Street, Carlton VIC 3010, Australia
 

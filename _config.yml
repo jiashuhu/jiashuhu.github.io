@@ -24,11 +24,11 @@ repository               : "academicpages/academicpages.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "Jiashu Hu"
+  name             : "Jiashu Hu 胡嘉树"
   pronouns         : # example: "he/him"  
   bio              : "PhD in Accounting"
   location         : "Melbourne, Australia"
-  employer         : # "HKUST"
+  employer         : "University of Melbourne"
   uri              : # URL
   email            : # "my.email.address@gmail.com" 
 

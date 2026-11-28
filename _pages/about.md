@@ -21,3 +21,43 @@ Publications
 Working Papers
 ------
 * The Unintended Decarbonization Effect of Exchange Rate Appreciation: Firm-Level Evidence from China (with Mi Dai and Bing Lu), 2024
+  
+* The Unintended Decarbonization Effect of Exchange Rate Appreciation: Firm-Level Evidence from China (with Mi Dai and Bing Lu), 2024
+  
+* The Unintended Decarbonization Effect of Exchange Rate Appreciation: Firm-Level Evidence from China (with Mi Dai and Bing Lu), 2024
+  
+* The Unintended Decarbonization Effect of Exchange Rate Appreciation: Firm-Level Evidence from China (with Mi Dai and Bing Lu), 2024
+  
+* The Unintended Decarbonization Effect of Exchange Rate Appreciation: Firm-Level Evidence from China (with Mi Dai and Bing Lu), 2024
+  
+* The Unintended Decarbonization Effect of Exchange Rate Appreciation: Firm-Level Evidence from China (with Mi Dai and Bing Lu), 2024
+  
+* The Unintended Decarbonization Effect of Exchange Rate Appreciation: Firm-Level Evidence from China (with Mi Dai and Bing Lu), 2024
+  
+* The Unintended Decarbonization Effect of Exchange Rate Appreciation: Firm-Level Evidence from China (with Mi Dai and Bing Lu), 2024
+  
+* The Unintended Decarbonization Effect of Exchange Rate Appreciation: Firm-Level Evidence from China (with Mi Dai and Bing Lu), 2024
+  
+* The Unintended Decarbonization Effect of Exchange Rate Appreciation: Firm-Level Evidence from China (with Mi Dai and Bing Lu), 2024
+  
+* The Unintended Decarbonization Effect of Exchange Rate Appreciation: Firm-Level Evidence from China (with Mi Dai and Bing Lu), 2024
+  
+* The Unintended Decarbonization Effect of Exchange Rate Appreciation: Firm-Level Evidence from China (with Mi Dai and Bing Lu), 2024
+  
+* The Unintended Decarbonization Effect of Exchange Rate Appreciation: Firm-Level Evidence from China (with Mi Dai and Bing Lu), 2024
+  
+* The Unintended Decarbonization Effect of Exchange Rate Appreciation: Firm-Level Evidence from China (with Mi Dai and Bing Lu), 2024
+
+
+
+
+
+
+
+
+
+
+
+
+
+
